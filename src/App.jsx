@@ -65,8 +65,7 @@ const App = () => {
     );
     const [searchTerm, setSearchTerm] = useState("");
     const [isShowSidebar, setIsShowSidebar] = useState(false);
-    const [isDisplayModalSearchForm, setIsDisplayModalSearchForm] =
-        useState(false);
+    useState(false);
 
     useEffect(() => {
         localStorage.setItem("user", JSON.stringify(user));
@@ -77,8 +76,6 @@ const App = () => {
             value={{
                 isShowSidebar,
                 setIsShowSidebar,
-                isDisplayModalSearchForm,
-                setIsDisplayModalSearchForm,
                 searchTerm,
                 setSearchTerm,
                 user,

@@ -7,23 +7,14 @@ import { useContext } from "react";
 import { AppContext } from "../../App";
 
 const UserBtns = () => {
-    const {
-        isShowSidebar,
-        setIsShowSidebar,
-        isDisplayModalSearchForm,
-        setIsDisplayModalSearchForm,
-        user,
-        setUser,
-    } = useContext(AppContext);
+    const { isShowSidebar, setIsShowSidebar, user, setUser } =
+        useContext(AppContext);
 
     return (
         <ul className="user-btns">
-            <button
-                className="link search-btn"
-                onClick={(event) => setIsDisplayModalSearchForm(true)}
-            >
+            <NavLink to="/search" className="link search-btn">
                 <IoIosSearch />
-            </button>
+            </NavLink>
             {user ? (
                 <NavLink className="link profile-btn" to="/user">
                     <FaRegUser />

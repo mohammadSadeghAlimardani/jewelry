@@ -1,0 +1,16 @@
+.user {
+    background-color: var(--main-bg);
+    padding-top: 6rem;
+    width: 100%;
+    height: calc(100vh - 6rem);
+    color: white;
+}
+.user .row-info {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.user .row-info h2 {
+    text-transform: capitalize;
+}

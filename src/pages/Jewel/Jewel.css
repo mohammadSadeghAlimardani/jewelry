@@ -1,7 +1,7 @@
 .jewel {
     width: 100%;
-    height: calc(100vh - 6rem);
-    padding-top: 6rem;
+    min-height: 100vh;
+    padding: 6rem 0;
     color: white;
     background-color: var(--main-bg);
 }

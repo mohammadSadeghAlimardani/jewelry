@@ -1,3 +1,26 @@
 .search {
-    margin-top: 6rem;
+    padding-top: 6rem;
+    background-color: var(--main-bg);
+    color: white;
+    min-height: calc(100vh - 6rem);
+}
+.search-center form {
+    max-width: 480px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: stretch;
+}
+.search-center form input {
+    font-family: "Roboto-Regular";
+    padding: 0.5rem;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.search-center form input:focus {
+    outline: none;
+}
+.search-center form button {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
 }
