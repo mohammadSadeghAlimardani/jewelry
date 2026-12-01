@@ -7,15 +7,48 @@
     display: grid;
     place-items: center;
 }
+@keyframes showFromLeft {
+    0% {
+        transform: translateX(-100%);
+    }
+    50% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+@keyframes fadeFromBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    50% {
+        opacity: 0;
+        transform: translateY(50%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 .hero-center h3 {
     color: var(--text-red-color);
     text-transform: uppercase;
+    animation-name: showFromLeft;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
 }
 .hero-center h2 {
     color: white;
     font-size: clamp(2.5rem, 5vw, 6rem);
     text-transform: uppercase;
     margin: 1rem 0;
+    animation-name: fadeFromBottom;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
 }
 .hero-center p {
     color: white;
